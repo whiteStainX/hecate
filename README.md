@@ -2,7 +2,9 @@
 
 > A concept-first, temporal, graph-based academic research exploration tool
 
-Hecate helps researchers discover and understand the evolution of academic concepts. Unlike traditional paper-centric tools, Hecate treats **concepts as first-class citizens** and **time as a structural dimension**, enabling users to answer questions like:
+It is now more of my personal flavoured tool design, not sure how helpful it can be for other people.
+
+Hecate helps researchers (in a wider sense) discover and understand the evolution of academic concepts. Unlike traditional paper-centric tools, Hecate treats **concepts as first-class citizens** and **time as a structural dimension**, enabling users to answer questions like:
 
 - How do concepts evolve over time?
 - How do ideas branch, converge, or fade?
